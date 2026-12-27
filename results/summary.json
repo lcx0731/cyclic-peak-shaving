@@ -1,0 +1,71 @@
+{
+  "hours": 3289,
+  "total_wh": 1927580,
+  "target_w": 2500,
+  "converter_w_each_way": 5000,
+  "one_way_efficiency": "19/20",
+  "ten_minute": {
+    "peak_w": 6480,
+    "capacity_wh": 1915.789,
+    "capacity_wh_exact": "36400/19",
+    "binding_start": "2016-01-24T08:20:00",
+    "binding_minutes": 60,
+    "best_ten_minute_cap_w": 2500
+  },
+  "hourly": [
+    {
+      "offset_minutes": 0,
+      "peak_w": 3650,
+      "capacity_wh": 1210.526,
+      "capacity_wh_exact": "23000/19",
+      "binding_start": "2016-01-24T08:00:00",
+      "binding_minutes": 60,
+      "best_ten_minute_cap_w": 3170
+    },
+    {
+      "offset_minutes": 10,
+      "peak_w": 4000,
+      "capacity_wh": 1578.947,
+      "capacity_wh_exact": "30000/19",
+      "binding_start": "2016-01-24T08:10:00",
+      "binding_minutes": 60,
+      "best_ten_minute_cap_w": 2820
+    },
+    {
+      "offset_minutes": 20,
+      "peak_w": 4320,
+      "capacity_wh": 1915.789,
+      "capacity_wh_exact": "36400/19",
+      "binding_start": "2016-01-24T08:20:00",
+      "binding_minutes": 60,
+      "best_ten_minute_cap_w": 2500
+    },
+    {
+      "offset_minutes": 30,
+      "peak_w": 4180,
+      "capacity_wh": 1768.421,
+      "capacity_wh_exact": "33600/19",
+      "binding_start": "2016-04-04T15:30:00",
+      "binding_minutes": 60,
+      "best_ten_minute_cap_w": 2640
+    },
+    {
+      "offset_minutes": 40,
+      "peak_w": 3910,
+      "capacity_wh": 1484.211,
+      "capacity_wh_exact": "28200/19",
+      "binding_start": "2016-04-04T15:40:00",
+      "binding_minutes": 60,
+      "best_ten_minute_cap_w": 2910
+    },
+    {
+      "offset_minutes": 50,
+      "peak_w": 3610,
+      "capacity_wh": 1273.684,
+      "capacity_wh_exact": "24200/19",
+      "binding_start": "2016-03-16T16:50:00",
+      "binding_minutes": 120,
+      "best_ten_minute_cap_w": 3110
+    }
+  ]
+}
